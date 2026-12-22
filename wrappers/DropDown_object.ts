@@ -73,7 +73,7 @@ async selectComboboxOption(text: string) {
   //   return;
   // }
   // this.element.click();
-  optionElement.click();
+  await optionElement.click();
 }  
 
 /**
